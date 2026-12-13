@@ -9,7 +9,7 @@ for(let i=0;i<24;i++){
  const midi=60+i, pitch=i%12, black=[1,3,6,8,10].includes(pitch);
  const b=document.createElement('button');b.type='button';b.className='key '+(black?'black':'white');b.dataset.midi=midi;
  const name=names[pitch]+(4+Math.floor(i/12));b.setAttribute('aria-label',name+'; tasto '+labels[i]);b.setAttribute('aria-pressed','false');
- b.innerHTML='<small>'+names[pitch]+'<br>'+labels[i]+'</small>';
+ b.innerHTML='<small><span class="note-name">'+names[pitch]+'</span><span class="pc-key">'+labels[i]+'</span></small>';
  if(black)b.style.left=(whites/14*100)+'%';else whites++;
  root.append(b);buttons.set(midi,b);
 }
@@ -26,3 +26,4 @@ window.addEventListener('keyup',e=>release('k'+e.code));
 root.addEventListener('keydown',e=>{if(!['Space','Enter'].includes(e.code)||!e.target.matches('.key'))return;e.preventDefault();press('a'+e.code,Number(e.target.dataset.midi));});
 window.addEventListener('keyup',e=>release('a'+e.code));
 window.addEventListener('blur',releaseAll);document.addEventListener('visibilitychange',()=>{if(document.hidden)releaseAll();});display();
+for(const [id,cls] of [['show-notes','hide-notes'],['show-pc-keys','hide-pc-keys']]){const toggle=document.getElementById(id);if(!toggle)continue;try{const saved=localStorage.getItem('orchestra2.'+id);if(saved!==null)toggle.checked=saved==='true';}catch{}const apply=()=>{root.classList.toggle(cls,!toggle.checked);try{localStorage.setItem('orchestra2.'+id,String(toggle.checked));}catch{}};toggle.addEventListener('change',apply);apply();}
