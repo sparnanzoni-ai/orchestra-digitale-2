@@ -2,7 +2,7 @@
 export const demo={title:'Esercizio di prova',notes:[60,62,64,65,67,67,69,67,65,64,62,60].map((midi,i)=>({midi,start:i*.75,duration:i===11?1.2:.55}))};
 export function bindRoll(root,song=demo){
  const canvas=document.querySelector('#roll'),g=canvas.getContext('2d'),start=document.querySelector('#roll-start'),pause=document.querySelector('#roll-pause'),reset=document.querySelector('#roll-reset'),status=document.querySelector('#roll-status');
- const lead=3, held=new Set();let tolerance=.22, rate=1, mode='training';let notes=[],state='idle',position=-lead,origin=0,frame=0,wrong=0;
+ const lead=3, held=new Set();let remote=false;let tolerance=.22, rate=1, mode='training';let notes=[],state='idle',position=-lead,origin=0,frame=0,wrong=0;
  const keys=new Map([...root.querySelectorAll('.key')].map(k=>[Number(k.dataset.midi),k]));
  function prepare(){notes=song.notes.map(n=>({...n,start:n.start/rate,duration:n.duration/rate,result:null}));wrong=0;position=-lead;status.textContent='Pronto: '+song.title;}
  const end=()=>Math.max(0,...notes.map(n=>n.start+n.duration))+tolerance;
@@ -16,8 +16,8 @@ export function bindRoll(root,song=demo){
  reset.addEventListener('click',()=>{stopFrame();state='idle';prepare();start.disabled=false;start.textContent='Avvia';pause.disabled=true;draw();});
  root.addEventListener('noteon',e=>{const midi=e.detail.midi;held.add(midi);if(state!=='running')return;const t=clock(),candidate=notes.filter(n=>!n.result&&n.midi===midi&&Math.abs(n.start-t)<=tolerance).sort((a,b)=>Math.abs(a.start-t)-Math.abs(b.start-t))[0];if(candidate)candidate.result='hit';else if(t>=-tolerance)wrong++;update();draw();});
  root.addEventListener('noteoff',e=>held.delete(e.detail.midi));
- document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='running')pause.click();});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&!remote&&state==='running')pause.click();});
  if(typeof ResizeObserver==='function')new ResizeObserver(draw).observe(canvas);else window.addEventListener('resize',draw);
  prepare();draw();
- return {setSong(next){reset.click();song=next;prepare();draw();},configure(options){rate=options.rate;mode=options.mode;tolerance=mode==='training'?.35:.22;reset.click();}};
+ return {startRemote(next,localAt){stopFrame();remote=true;song=next;rate=1;mode='orchestra';tolerance=.22;prepare();origin=performance.now()+localAt-Date.now();state='running';start.disabled=true;pause.disabled=true;tick();},stopRemote(){remote=false;stopFrame();state='idle';prepare();draw();},setSong(next){reset.click();song=next;prepare();draw();},configure(options){rate=options.rate;mode=options.mode;tolerance=mode==='training'?.35:.22;reset.click();}};
 }
