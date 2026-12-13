@@ -1,6 +1,7 @@
 // Node.js 20+; npm install; npm start. Serve only public application files.
 import express from 'express';
 import {WebSocketServer} from 'ws';
+import {readFileSync} from 'node:fs';
 import {randomInt,randomUUID} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 const app=express(), root=fileURLToPath(new URL('../',import.meta.url));
@@ -10,17 +11,19 @@ for(const dir of ['css','js','brani'])app.use('/'+dir,express.static(root+dir,{d
 const server=app.listen(process.env.PORT||8080,'0.0.0.0');
 const wss=new WebSocketServer({server,path:'/orchestra',maxPayload:8192});
 const rooms=new Map();
+const catalog=JSON.parse(readFileSync(root+'brani/catalogo.json','utf8')).brani;
+const heartbeat=setInterval(()=>{for(const ws of wss.clients){if(ws.alive===false){ws.terminate();continue;}ws.alive=false;ws.ping();}},15000);wss.on('close',()=>clearInterval(heartbeat));
 const send=(ws,data)=>{if(ws.readyState===1)ws.send(JSON.stringify(data));};
 function roster(r){const players=[...r.players.values()].map(p=>({id:p.id,name:p.name,ready:p.ready,part:p.part}));send(r.host,{type:'roster',players});}
 function leave(ws){const r=rooms.get(ws.room);if(!r)return;if(r.host===ws){rooms.delete(ws.room);for(const p of r.players.values()){send(p.ws,{type:'closed'});p.ws.room=null;}}else{r.players.delete(ws);roster(r);}ws.room=null;}
-wss.on('connection',ws=>{ws.on('error',()=>{});ws.on('close',()=>leave(ws));ws.on('message',raw=>{try{const m=JSON.parse(raw.toString());if(!m||typeof m!=='object')return;
+wss.on('connection',ws=>{ws.alive=true;ws.on('pong',()=>{ws.alive=true;});ws.on('error',()=>{});ws.on('close',()=>leave(ws));ws.on('message',raw=>{try{const m=JSON.parse(raw.toString());if(!m||typeof m!=='object')return;
 if(m.type==='ping'){send(ws,{type:'pong',client:m.client,server:Date.now()});return;}
 if(m.type==='create'){if(rooms.size>=100)throw Error('Limite stanze');leave(ws);let code;do{code=String(randomInt(100000,1000000));}while(rooms.has(code));rooms.set(code,{host:ws,players:new Map(),running:false});ws.room=code;send(ws,{type:'created',code});return;}
 if(m.type==='join'){const code=String(m.code),r=rooms.get(code);if(!r||r.running||r.players.size>=40||r.host===ws)throw Error('Stanza non disponibile');leave(ws);const p={ws,id:randomUUID(),name:String(m.name||'Ospite').trim().slice(0,40)||'Ospite',ready:false,part:null};r.players.set(ws,p);ws.room=code;send(ws,{type:'joined',code,id:p.id});roster(r);return;}
 const r=rooms.get(ws.room);if(!r)return;
 if(m.type==='leave'){leave(ws);return;}
 if(r.host===ws){if(m.type==='assign'&&!r.running){const p=[...r.players.values()].find(p=>p.id===m.id);if(p){p.part=String(m.part).slice(0,80);p.ready=false;send(p.ws,{type:'assigned',part:p.part});roster(r);}}
-if(m.type==='start'&&!r.running){if(!r.players.size||[...r.players.values()].some(p=>!p.ready))throw Error('Attendi tutti gli studenti');const at=Date.now()+5000;r.running=true;for(const p of r.players.values())send(p.ws,{type:'start',at,song:String(m.song),part:p.part,rate:1});send(ws,{type:'started',at});}
+if(m.type==='start'&&!r.running){if(!r.players.size||[...r.players.values()].some(p=>!p.ready))throw Error('Attendi tutti gli studenti');const song=catalog.find(s=>s.id===m.song);if(!song||[...r.players.values()].some(p=>!song.parts.some(x=>x.id===p.part)))throw Error('Brano o parti non validi');const at=Date.now()+5000;r.running=true;r.song=song;r.runId=randomUUID();for(const p of r.players.values())p.resultReceived=false;for(const p of r.players.values())send(p.ws,{type:'start',at,runId:r.runId,song:String(m.song),part:p.part,rate:1});send(ws,{type:'started',at});}
 if(m.type==='stop'){r.running=false;for(const p of r.players.values()){p.ready=false;send(p.ws,{type:'stop'});}roster(r);}return;}
-const p=r.players.get(ws);if(!p)return;if(m.type==='ready'&&!r.running){p.ready=Boolean(m.ready);roster(r);}if(m.type==='result'&&r.running){send(r.host,{type:'result',id:p.id,result:m.result});}
+const p=r.players.get(ws);if(!p)return;if(m.type==='ready'&&!r.running){p.ready=Boolean(m.ready);roster(r);}if(m.type==='result'&&r.running&&m.runId===r.runId&&!p.resultReceived){const d=m.result,total=r.song.parts.find(x=>x.id===p.part).notes.length;if(!d||d.total!==total||![d.hit,d.miss,d.wrong].every(x=>Number.isSafeInteger(x)&&x>=0)||d.hit+d.miss!==total||d.wrong>100000)throw Error('Risultato non valido');p.resultReceived=true;send(r.host,{type:'result',id:p.id,result:{hit:d.hit,miss:d.miss,total,wrong:d.wrong}});}
 }catch(e){send(ws,{type:'error',message:String(e.message).slice(0,150)});}});});
