@@ -11,7 +11,7 @@ export function bindRoll(root,song=demo){
  function update(){const hit=notes.filter(n=>n.result==='hit').length,miss=notes.filter(n=>n.result==='miss').length;status.textContent='Corrette: '+hit+' · Mancate: '+miss+' · Errori: '+wrong;}
  function tick(){if(state!=='running')return;position=clock();for(const n of notes)if(!n.result&&position>n.start+tolerance)n.result='miss';update();draw();if(position>=end()){state='finished';start.disabled=false;pause.disabled=true;status.textContent+=' · Esercizio terminato';return;}frame=requestAnimationFrame(tick);}
  function stopFrame(){cancelAnimationFrame(frame);}
- start.addEventListener('click',()=>{if(state==='running')return;if(state!=='paused')prepare();origin=performance.now()-position*1000;state='running';start.disabled=true;pause.disabled=false;tick();});
+ start.addEventListener('click',()=>{if(state==='running')return;if(state!=='paused')prepare();origin=performance.now()-position*1000;state='running';start.textContent='Avvia';start.disabled=true;pause.disabled=false;tick();});
  pause.addEventListener('click',()=>{if(state!=='running')return;position=clock();state='paused';stopFrame();start.disabled=false;pause.disabled=true;start.textContent='Riprendi';draw();});
  reset.addEventListener('click',()=>{stopFrame();state='idle';prepare();start.disabled=false;start.textContent='Avvia';pause.disabled=true;draw();});
  root.addEventListener('noteon',e=>{const midi=e.detail.midi;held.add(midi);if(state!=='running')return;const t=clock(),candidate=notes.filter(n=>!n.result&&n.midi===midi&&Math.abs(n.start-t)<=tolerance).sort((a,b)=>Math.abs(a.start-t)-Math.abs(b.start-t))[0];if(candidate)candidate.result='hit';else if(t>=-tolerance)wrong++;update();draw();});
@@ -19,4 +19,5 @@ export function bindRoll(root,song=demo){
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='running')pause.click();});
  if(typeof ResizeObserver==='function')new ResizeObserver(draw).observe(canvas);else window.addEventListener('resize',draw);
  prepare();draw();
+ return {setSong(next){reset.click();song=next;prepare();draw();}};
 }
