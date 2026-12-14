@@ -1,0 +1,3 @@
+import {validateShared,makeShared} from '../beta-midi/js/shared-library.js';
+const song={id:'local-midi-123',title:'Prova',bpm:80,parts:[{id:'m',name:'Melodia',notes:[{midi:60,beat:0,duration:1}]}]};
+const data=makeShared([song]);if(data.brani[0].id!=='shared-123')throw Error('ID');if(makeShared([song],data.brani).brani.length!==1)throw Error('Duplicato');let rejected=false;try{validateShared({schemaVersion:1,brani:[{...data.brani[0],bpm:0}]});}catch{rejected=true;}if(!rejected)throw Error('Validazione');console.log('Catalogo condiviso OK');

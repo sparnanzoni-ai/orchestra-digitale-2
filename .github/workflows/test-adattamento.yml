@@ -16,3 +16,6 @@ jobs:
           node-version: '22'
       - run: node --experimental-default-type=module tests/adattamento-midi.mjs
       - run: node --experimental-default-type=module --check beta-midi/js/midi-ui.js
+
+      - run: node --experimental-default-type=module tests/condivisi-midi.mjs
+      - run: node --experimental-default-type=module --check beta-midi/js/catalogo.js

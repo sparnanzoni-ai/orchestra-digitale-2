@@ -1,4 +1,5 @@
-import {bindMidi} from './midi-ui.js?v=didattica2';
+import {fetchShared} from './shared-library.js?v=1';
+import {bindMidi} from './midi-ui.js?v=shared1';
 // Catalog format: beat and duration in quarter-note units; swing maps subdivisions.
 export function compilePart(song,part){
  if(!Number.isFinite(song.bpm)||song.bpm<=0)throw new Error('BPM non valido');
@@ -12,7 +13,7 @@ export function compilePart(song,part){
 export async function bindCatalog(roll){
  const songs=document.querySelector('#song-select'),parts=document.querySelector('#part-select'),info=document.querySelector('#song-info');
  try{const response=await fetch(new URL('../brani/catalogo.json',import.meta.url));if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();if(data.schemaVersion!==1||!Array.isArray(data.brani)||!data.brani.length)throw new Error('Catalogo non valido');
- const entries=data.brani;for(const s of entries)songs.add(new Option(s.title,s.id));
+ const entries=[...data.brani];let shared=[];try{shared=await fetchShared();}catch(e){const msg=document.querySelector('#shared-status');if(msg)msg.textContent='Repertorio online non disponibile: '+e.message;}entries.push(...shared.filter(s=>!entries.some(x=>x.id===s.id)));for(const s of entries)songs.add(new Option((s.id.startsWith('shared-')?'[Docente] ':'')+s.title,s.id));const sharedStatus=document.querySelector('#shared-status');if(sharedStatus&&!sharedStatus.textContent)sharedStatus.textContent='Repertorio online: '+shared.length+' brani.';
  function current(){return entries.find(s=>s.id===songs.value);}
  function load(){try{const s=current(),p=s.parts.find(p=>p.id===parts.value);roll.setSong(compilePart(s,p));info.textContent=s.bpm+' BPM · '+s.key+(s.swing>.5?' · Swing':'');}catch(e){info.textContent='Errore: '+e.message;}}
  function selectSong(){const s=current();parts.replaceChildren();for(const p of s.parts)parts.add(new Option(p.name,p.id));load();}
