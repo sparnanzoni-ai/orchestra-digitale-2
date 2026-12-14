@@ -1,3 +1,4 @@
+import {fetchShared} from './shared-library.js?v=backend1';
 import {compilePart} from './catalogo.js';
 import {unlock,allNotesOff} from './audio.js';
 export function bindOrchestra(root,roll){
@@ -7,7 +8,7 @@ export function bindOrchestra(root,roll){
  const controls=['roll-start','roll-pause','roll-reset','song-select','part-select','practice-speed','practice-mode','player-name'];
  function lock(on){for(const id of controls)$(id).disabled=on;join.disabled=on;code.disabled=on;leave.disabled=!on;ready.disabled=!on||!assigned||running||offset===null||!entries;}
  function cleanup(){clearTimeout(timer);clearInterval(probe);running=false;joined=false;assigned=null;offset=null;best=Infinity;samples=[];runId=null;roll.stopRemote();allNotesOff();lock(false);$('roll-pause').disabled=true;$('practice-mode').dispatchEvent(new Event('change'));$('song-select').dispatchEvent(new Event('change'));}
- async function load(){const res=await fetch(new URL('../brani/catalogo.json',import.meta.url));if(!res.ok)throw Error('Catalogo non disponibile');entries=(await res.json()).brani;}
+ async function load(){const res=await fetch(new URL('../brani/catalogo.json',import.meta.url));if(!res.ok)throw Error('Catalogo non disponibile');entries=[...(await res.json()).brani,...await fetchShared()];}
  const catalog=load().catch(e=>{status.textContent=e.message;});
  join.addEventListener('click',()=>{if(!/^\d{6}$/.test(code.value.trim())){status.textContent='Inserisci un codice di sei cifre.';return;}if(ws)return;join.disabled=true;status.textContent='Connessione…';const endpoint=new URL('/orchestra',location.href);endpoint.protocol=location.protocol==='https:'?'wss:':'ws:';try{ws=new WebSocket(endpoint);}catch{join.disabled=false;status.textContent='Server non disponibile';return;}const socket=ws;
  socket.onopen=()=>{send({type:'join',code:code.value.trim(),name:$('player-name').value.trim()||'Ospite'});const ping=()=>send({type:'ping',client:Date.now()});ping();probe=setInterval(ping,1500);};

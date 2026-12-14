@@ -6,5 +6,5 @@ export function validateShared(data){
  if(s.swing!==undefined&&(!Number.isFinite(s.swing)||s.swing<.5||s.swing>=1))throw Error('Swing non valido');return s;
  });
 }
-export async function fetchShared(){const r=await fetch(new URL('../brani/condivisi.json',import.meta.url),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return validateShared(await r.json());}
+export async function fetchShared(){let r=await fetch(new URL('/api/catalogo',location.href),{cache:'no-store'});if(r.status===404||!r.headers.get('content-type')?.includes('application/json'))r=await fetch(new URL('../brani/condivisi.json',import.meta.url),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return validateShared(await r.json());}
 export function makeShared(local,existing=[]){const result=[...existing],ids=new Set(result.map(s=>s.id));for(const song of local){const id='shared-'+song.id.replace(/^local-midi-/,'').replace(/[^a-zA-Z0-9-]/g,'-');const item={...song,id};const i=result.findIndex(s=>s.id===id);if(i>=0)result[i]=item;else result.push(item);}return {schemaVersion:1,brani:validateShared({schemaVersion:1,brani:result})};}

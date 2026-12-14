@@ -1,4 +1,4 @@
-import {fetchShared} from './shared-library.js?v=1';
+import {fetchShared} from './shared-library.js?v=backend1';
 // Catalog format: beat and duration in quarter-note units; swing maps subdivisions.
 export function compilePart(song,part){
  if(!Number.isFinite(song.bpm)||song.bpm<=0)throw new Error('BPM non valido');
