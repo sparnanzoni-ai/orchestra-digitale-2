@@ -9,3 +9,7 @@ const s=createSupabaseStore(opts);assert.deepEqual(await s.get(),[song]);await s
 const extra={...song,id:'shared-test-natale-v1'};
 row={dati:{schemaVersion:1,brani:[song],astroMigration:true},updated_at:'2026-12-14T00:00:00Z'};
 const migrated=createSupabaseStore({...opts,seed:[song,extra]});assert.deepEqual(await migrated.get(),[song,extra]);await migrated.put([song]);assert.deepEqual(await createSupabaseStore({...opts,seed:[song,extra]}).get(),[song]);console.log('Migrazione senza duplicati e senza ripristino dei brani eliminati OK');
+
+const extra2={...song,id:'shared-test-natale-v2'};
+row={dati:{schemaVersion:1,brani:[song],astroMigration:true,natale2026v1:true},updated_at:'2026-12-14T00:00:00Z'};
+const next=createSupabaseStore({...opts,seed:[song,extra,extra2]});assert.deepEqual(await next.get(),[song,extra2]);await next.put([song]);assert.deepEqual(await createSupabaseStore({...opts,seed:[song,extra,extra2]}).get(),[song]);
