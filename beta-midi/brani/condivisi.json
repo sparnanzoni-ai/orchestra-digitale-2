@@ -435,6 +435,382 @@
           ]
         }
       ]
+    },
+    {
+      "id": "shared-astro-del-ciel-v1",
+      "title": "Astro del ciel – versione didattica",
+      "bpm": 84,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1.5
+            },
+            {
+              "midi": 69,
+              "beat": 1.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 2,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 3,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 6,
+              "duration": 1.5
+            },
+            {
+              "midi": 69,
+              "beat": 7.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 8,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 9,
+              "duration": 3
+            },
+            {
+              "midi": 74,
+              "beat": 12,
+              "duration": 2
+            },
+            {
+              "midi": 74,
+              "beat": 14,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 15,
+              "duration": 3
+            },
+            {
+              "midi": 72,
+              "beat": 18,
+              "duration": 2
+            },
+            {
+              "midi": 72,
+              "beat": 20,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 21,
+              "duration": 3
+            },
+            {
+              "midi": 69,
+              "beat": 24,
+              "duration": 2
+            },
+            {
+              "midi": 69,
+              "beat": 26,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 27,
+              "duration": 1.5
+            },
+            {
+              "midi": 71,
+              "beat": 28.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 29,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 30,
+              "duration": 1.5
+            },
+            {
+              "midi": 69,
+              "beat": 31.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 32,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 33,
+              "duration": 3
+            },
+            {
+              "midi": 69,
+              "beat": 36,
+              "duration": 2
+            },
+            {
+              "midi": 69,
+              "beat": 38,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 39,
+              "duration": 1.5
+            },
+            {
+              "midi": 71,
+              "beat": 40.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 41,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 42,
+              "duration": 1.5
+            },
+            {
+              "midi": 69,
+              "beat": 43.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 44,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 45,
+              "duration": 3
+            },
+            {
+              "midi": 74,
+              "beat": 48,
+              "duration": 2
+            },
+            {
+              "midi": 74,
+              "beat": 50,
+              "duration": 1
+            },
+            {
+              "midi": 77,
+              "beat": 51,
+              "duration": 1.5
+            },
+            {
+              "midi": 74,
+              "beat": 52.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 53,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 54,
+              "duration": 3
+            },
+            {
+              "midi": 76,
+              "beat": 57,
+              "duration": 3
+            },
+            {
+              "midi": 72,
+              "beat": 60,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 61,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 62,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 63,
+              "duration": 1.5
+            },
+            {
+              "midi": 65,
+              "beat": 64.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 65,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 66,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 69,
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "id": "basso",
+          "name": "Basso semplice",
+          "notes": [
+            {
+              "midi": 60,
+              "beat": 0,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 3,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 6,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 9,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 12,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 15,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 18,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 21,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 24,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 27,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 30,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 33,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 36,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 39,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 42,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 45,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 48,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 51,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 54,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 57,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 60,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 63,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 66,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 69,
+              "duration": 3
+            }
+          ]
+        }
+      ]
     }
   ]
 }
