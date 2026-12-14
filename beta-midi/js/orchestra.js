@@ -1,3 +1,4 @@
+import {orchestraPart,roleLabel} from './orchestra-roles.js?v=1';
 import {fetchShared} from './shared-library.js?v=backend1';
 import {compilePart} from './catalogo.js';
 import {unlock,allNotesOff} from './audio.js';
@@ -15,8 +16,8 @@ export function bindOrchestra(root,roll){
  socket.onmessage=async e=>{if(socket!==ws)return;try{const m=JSON.parse(e.data);switch(m.type){
  case 'joined':joined=true;roll.stopRemote();lock(true);status.textContent='Stanza '+m.code+' · Attendi la parte assegnata.';break;
  case 'pong':{const now=Date.now(),rtt=now-m.client;if(rtt>=0&&rtt<2000){samples.push({rtt,offset:m.server-(m.client+now)/2});if(samples.length>8)samples.shift();const sample=[...samples].sort((a,b)=>a.rtt-b.rtt)[0];best=sample.rtt;offset=sample.offset;}if(joined)lock(true);break;}
- case 'assigned':assigned=m.part;ready.textContent='Sono pronto';status.textContent='Parte assegnata: '+assigned;await catalog;if(joined)lock(true);break;
- case 'start':{if(!joined)break;await catalog;if(socket!==ws||!joined)break;const song=entries?.find(s=>s.id===m.song),part=song?.parts.find(p=>p.id===m.part);if(!part||offset===null)throw Error('Parte o sincronizzazione non disponibile');running=true;runId=m.runId;lock(true);const localAt=m.at-offset;if(localAt<Date.now()+300){status.textContent='Avvio ricevuto troppo tardi: riconnettiti per la prossima prova.';socket.close();break;}roll.startRemote(compilePart(song,part),localAt);status.textContent='Esecuzione sincronizzata · '+song.title+' — '+part.name;break;}
+ case 'assigned':assigned=m.part;ready.textContent='Sono pronto';status.textContent='Parte assegnata: '+roleLabel(assigned);await catalog;if(joined)lock(true);break;
+ case 'start':{if(!joined)break;await catalog;if(socket!==ws||!joined)break;const song=entries?.find(s=>s.id===m.song),part=song&&orchestraPart(song,m.part);if(!part||offset===null)throw Error('Parte o sincronizzazione non disponibile');running=true;runId=m.runId;lock(true);const localAt=m.at-offset;if(localAt<Date.now()+300){status.textContent='Avvio ricevuto troppo tardi: riconnettiti per la prossima prova.';socket.close();break;}roll.startRemote(compilePart(song,part),localAt);status.textContent='Esecuzione sincronizzata · '+song.title+' — '+part.name;break;}
  case 'finished':running=false;runId=null;roll.stopRemote();allNotesOff();ready.textContent='Sono pronto';lock(true);status.textContent='Prova conclusa. Attendi il docente.';break;
  case 'stop':running=false;runId=null;roll.stopRemote();allNotesOff();ready.textContent='Sono pronto';lock(true);status.textContent='Esecuzione arrestata dal docente.';break;
  case 'closed':socket.close();break;
