@@ -13,36 +13,34 @@ export function createSupabaseStore({url,key,seed=[],request=fetch}){
   if(!r.ok)throw Error('Database non disponibile (HTTP '+r.status+')');
   return r.status===204?null:await r.json().catch(()=>null);
  }
- let migrationDone=false;
- async function migrate(){
-  if(migrationDone)return;
-  const addition=seed.find(s=>s.id==='shared-astro-del-ciel-v1');if(!addition){migrationDone=true;return;}
-  for(let i=0;i<5;i++){
-   const rows=await call('GET','id=eq.catalogo-v1&select=dati');if(!Array.isArray(rows)||!rows.length)return;
-   const old=rows[0].dati;if(old.astroMigration===true){migrationDone=true;return;}
-   const current=validate(old);if(!current.brani.some(s=>s.id===addition.id))current.brani.push(addition);
-   const data={...validate(current),astroMigration:true};if(Buffer.byteLength(JSON.stringify(data))>5*1024*1024)throw Error('Catalogo troppo grande');
-   // Use updated_at for compare-and-swap instead of a potentially large JSON URL.
-   const fresh=await call('GET','id=eq.catalogo-v1&select=dati,updated_at');if(!Array.isArray(fresh)||!fresh.length||!fresh[0].updated_at)throw Error('Versione archivio non disponibile');
-   if(JSON.stringify(fresh[0].dati)!==JSON.stringify(old))continue;
-   const q=new URLSearchParams({id:'eq.catalogo-v1',updated_at:'eq.'+fresh[0].updated_at}).toString();
-   const updated=await call('PATCH',q,{dati:data,updated_at:new Date().toISOString()},'return=representation');if(Array.isArray(updated)&&updated.length){migrationDone=true;return;}
-  }throw Error('Archivio in aggiornamento: riprova');
- }
+ const additions=seed.filter(s=>s.id==='shared-astro-del-ciel-v1'||s.id.endsWith('-natale-v1'));
+ const marker='natale2026v1';
  async function get(){
-  const rows=await call('GET','id=eq.catalogo-v1&select=dati');
-  if(!Array.isArray(rows))throw Error('Risposta database non valida');
-  if(rows.length){await migrate();if(!seed.some(s=>s.id==='shared-astro-del-ciel-v1'))return validate(rows[0].dati).brani;const latest=await call('GET','id=eq.catalogo-v1&select=dati');if(!Array.isArray(latest)||!latest.length)throw Error('Archivio non leggibile');return validate(latest[0].dati).brani;}
-  const data=validate({schemaVersion:1,brani:seed});
-  await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:{...data,...(seed.some(s=>s.id==='shared-astro-del-ciel-v1')?{astroMigration:true}:{})}},'resolution=ignore-duplicates,return=minimal');
-  const saved=await call('GET','id=eq.catalogo-v1&select=dati');
-  if(!Array.isArray(saved)||!saved.length)throw Error('Inizializzazione archivio non riuscita');
-  return validate(saved[0].dati).brani;
+  for(let i=0;i<6;i++){
+   const rows=await call('GET','id=eq.catalogo-v1&select=dati,updated_at');
+   if(!Array.isArray(rows))throw Error('Risposta database non valida');
+   if(!rows.length){
+    const data={...validate({schemaVersion:1,brani:seed}),astroMigration:true,[marker]:true};
+    await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:data},'resolution=ignore-duplicates,return=minimal');continue;
+   }
+   const row=rows[0],old=row.dati,current=validate(old);
+   if(!additions.length||old[marker]===true)return current.brani;
+   for(const song of additions){
+    if(song.id==='shared-astro-del-ciel-v1'&&old.astroMigration===true)continue;
+    if(!current.brani.some(s=>s.id===song.id))current.brani.push(song);
+   }
+   const data={...validate(current),astroMigration:true,[marker]:true};
+   if(Buffer.byteLength(JSON.stringify(data))>5*1024*1024)throw Error('Catalogo troppo grande');
+   if(!row.updated_at)throw Error('Versione archivio non disponibile');
+   const q=new URLSearchParams({id:'eq.catalogo-v1',updated_at:'eq.'+row.updated_at}).toString();
+   const updated=await call('PATCH',q,{dati:data,updated_at:new Date().toISOString()},'return=representation');
+   if(Array.isArray(updated)&&updated.length)return validate(updated[0].dati).brani;
+  }throw Error('Archivio in aggiornamento: riprova');
  }
  async function put(brani){
   const data=validate({schemaVersion:1,brani});
   if(Buffer.byteLength(JSON.stringify(data))>5*1024*1024)throw Error('Catalogo troppo grande');
-  await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:{...data,...(seed.some(s=>s.id==='shared-astro-del-ciel-v1')?{astroMigration:true}:{})},updated_at:new Date().toISOString()},'resolution=merge-duplicates,return=minimal');return data;
+  await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:{...data,astroMigration:true,[marker]:true},updated_at:new Date().toISOString()},'resolution=merge-duplicates,return=minimal');return data;
  }
  return {get,put};
 }

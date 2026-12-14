@@ -811,6 +811,1424 @@
           ]
         }
       ]
+    },
+    {
+      "id": "shared-we-wish-natale-v1",
+      "title": "We Wish You a Merry Christmas – ritornello",
+      "bpm": 108,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia didattica",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 1,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 2,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 3,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 4,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 5,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 6,
+              "duration": 2
+            },
+            {
+              "midi": 69,
+              "beat": 8,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 9,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 10,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 11,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 12,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 13,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 14,
+              "duration": 2
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 17,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 18,
+              "duration": 1
+            },
+            {
+              "midi": 77,
+              "beat": 19,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 20,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 21,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 22,
+              "duration": 2
+            },
+            {
+              "midi": 69,
+              "beat": 24,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 25,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 26,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 27,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 28,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 29,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 30,
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "id": "basso",
+          "name": "Basso semplice",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 62,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 16,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 19,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 22,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 25,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 28,
+              "duration": 5
+            }
+          ]
+        },
+        {
+          "id": "armonia",
+          "name": "Accordi",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 69,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 72,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 62,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 69,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 71,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 74,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 71,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 16,
+              "duration": 3
+            },
+            {
+              "midi": 69,
+              "beat": 16,
+              "duration": 3
+            },
+            {
+              "midi": 72,
+              "beat": 16,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 19,
+              "duration": 3
+            },
+            {
+              "midi": 71,
+              "beat": 19,
+              "duration": 3
+            },
+            {
+              "midi": 74,
+              "beat": 19,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 22,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 22,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 22,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 25,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 25,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 25,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 28,
+              "duration": 5
+            },
+            {
+              "midi": 64,
+              "beat": 28,
+              "duration": 5
+            },
+            {
+              "midi": 67,
+              "beat": 28,
+              "duration": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared-deck-natale-v1",
+      "title": "Deck the Halls – prima strofa",
+      "bpm": 112,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia didattica",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1.5
+            },
+            {
+              "midi": 65,
+              "beat": 1.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 2,
+              "duration": 1
+            },
+            {
+              "midi": 62,
+              "beat": 3,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 1
+            },
+            {
+              "midi": 62,
+              "beat": 5,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 6,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 7,
+              "duration": 1
+            },
+            {
+              "midi": 62,
+              "beat": 8,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 8.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 9,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 9.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 10,
+              "duration": 1.5
+            },
+            {
+              "midi": 62,
+              "beat": 11.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 60,
+              "beat": 12,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 13,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 14,
+              "duration": 2
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 1.5
+            },
+            {
+              "midi": 65,
+              "beat": 17.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 18,
+              "duration": 1
+            },
+            {
+              "midi": 62,
+              "beat": 19,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 1
+            },
+            {
+              "midi": 62,
+              "beat": 21,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 22,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 23,
+              "duration": 1
+            },
+            {
+              "midi": 62,
+              "beat": 24,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 24.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 25,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 25.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 26,
+              "duration": 1.5
+            },
+            {
+              "midi": 62,
+              "beat": 27.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 60,
+              "beat": 28,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 29,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 30,
+              "duration": 2
+            }
+          ]
+        },
+        {
+          "id": "basso",
+          "name": "Basso semplice",
+          "notes": [
+            {
+              "midi": 60,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 24,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 28,
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "id": "armonia",
+          "name": "Accordi",
+          "notes": [
+            {
+              "midi": 60,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 71,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 74,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 24,
+              "duration": 4
+            },
+            {
+              "midi": 71,
+              "beat": 24,
+              "duration": 4
+            },
+            {
+              "midi": 74,
+              "beat": 24,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 28,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 28,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 28,
+              "duration": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared-o-christmas-tree-natale-v1",
+      "title": "O Christmas Tree – tema",
+      "bpm": 88,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia didattica",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 1,
+              "duration": 1.5
+            },
+            {
+              "midi": 72,
+              "beat": 2.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 3,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 4,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 5,
+              "duration": 1.5
+            },
+            {
+              "midi": 76,
+              "beat": 6.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 7,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 8,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 9,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 10,
+              "duration": 1
+            },
+            {
+              "midi": 77,
+              "beat": 11,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 12,
+              "duration": 2
+            },
+            {
+              "midi": 74,
+              "beat": 14,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 15,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 18,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 19,
+              "duration": 1.5
+            },
+            {
+              "midi": 72,
+              "beat": 20.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 21,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 22,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 23,
+              "duration": 1.5
+            },
+            {
+              "midi": 76,
+              "beat": 24.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 25,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 26,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 27,
+              "duration": 1
+            },
+            {
+              "midi": 76,
+              "beat": 28,
+              "duration": 1
+            },
+            {
+              "midi": 77,
+              "beat": 29,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 30,
+              "duration": 2
+            },
+            {
+              "midi": 74,
+              "beat": 32,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 33,
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "id": "basso",
+          "name": "Basso semplice",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 17,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 23,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 26,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 29,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 32,
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "id": "armonia",
+          "name": "Accordi",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 0,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 1,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 7,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 71,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 74,
+              "beat": 10,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 13,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 16,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 16,
+              "duration": 1
+            },
+            {
+              "midi": 60,
+              "beat": 17,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 17,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 17,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 20,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 20,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 23,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 23,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 23,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 26,
+              "duration": 3
+            },
+            {
+              "midi": 71,
+              "beat": 26,
+              "duration": 3
+            },
+            {
+              "midi": 74,
+              "beat": 26,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 29,
+              "duration": 3
+            },
+            {
+              "midi": 64,
+              "beat": 29,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 29,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 32,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 32,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 32,
+              "duration": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared-joy-world-natale-v1",
+      "title": "Joy to the World – prima frase",
+      "bpm": 100,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia didattica",
+          "notes": [
+            {
+              "midi": 72,
+              "beat": 0,
+              "duration": 2
+            },
+            {
+              "midi": 71,
+              "beat": 2,
+              "duration": 1.5
+            },
+            {
+              "midi": 69,
+              "beat": 3.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 4,
+              "duration": 3
+            },
+            {
+              "midi": 65,
+              "beat": 7,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 8,
+              "duration": 2
+            },
+            {
+              "midi": 62,
+              "beat": 10,
+              "duration": 2
+            },
+            {
+              "midi": 60,
+              "beat": 12,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 15,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 16,
+              "duration": 3
+            },
+            {
+              "midi": 69,
+              "beat": 19,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 20,
+              "duration": 3
+            },
+            {
+              "midi": 71,
+              "beat": 23,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 24,
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "id": "basso",
+          "name": "Basso semplice",
+          "notes": [
+            {
+              "midi": 60,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 65,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 24,
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "id": "armonia",
+          "name": "Accordi",
+          "notes": [
+            {
+              "midi": 60,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 4,
+              "duration": 4
+            },
+            {
+              "midi": 65,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 69,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 72,
+              "beat": 8,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 12,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 71,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 74,
+              "beat": 16,
+              "duration": 4
+            },
+            {
+              "midi": 60,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 64,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 20,
+              "duration": 4
+            },
+            {
+              "midi": 67,
+              "beat": 24,
+              "duration": 4
+            },
+            {
+              "midi": 71,
+              "beat": 24,
+              "duration": 4
+            },
+            {
+              "midi": 74,
+              "beat": 24,
+              "duration": 4
+            }
+          ]
+        }
+      ]
     }
   ]
 }
