@@ -1,4 +1,4 @@
-import {bindMidi} from './midi-ui.js?v=library1';
+import {bindMidi} from './midi-ui.js?v=didattica2';
 // Catalog format: beat and duration in quarter-note units; swing maps subdivisions.
 export function compilePart(song,part){
  if(!Number.isFinite(song.bpm)||song.bpm<=0)throw new Error('BPM non valido');
