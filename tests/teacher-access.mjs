@@ -31,7 +31,7 @@ globalThis.WebSocket=class {
  static OPEN=1;
  readyState=1;
  constructor(){socket=this}
- send(raw){assert.equal(JSON.parse(raw).type,'create');this.onmessage({data:JSON.stringify({type:'created',code:'123456'})})}
+ send(raw){const m=JSON.parse(raw);if(m.type==='create'){this.onmessage({data:JSON.stringify({type:'created',code:'123456'})});return;}assert.equal(m.type,'select-song');assert.ok(m.song);}
  close(){this.readyState=3}
 };
 await import('../beta-midi/js/docente.js');
