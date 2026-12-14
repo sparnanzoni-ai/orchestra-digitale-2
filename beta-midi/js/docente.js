@@ -1,3 +1,4 @@
+import {sortSongs,songLabel} from './difficulty.js?v=1';
 import {fetchShared} from './shared-library.js?v=backend1';
 import {makeScores,musicalScore,finalScore,exportScores} from './valutazione.js';
 const $=id=>document.getElementById(id);
@@ -18,4 +19,4 @@ create.addEventListener('click',()=>{pending=true;render();status.textContent='C
 song.addEventListener('change',()=>{assignAll();render();});$('assign-all').addEventListener('click',()=>{if(code&&!running&&!pending)assignAll();});
 start.addEventListener('click',()=>{pending=true;send({type:'start',song:song.value});render();});stop.addEventListener('click',()=>{send({type:'stop'});running=false;pending=false;status.textContent='Sessione arrestata.';render();});close.addEventListener('click',()=>{send({type:'leave'});ws?.close();});
 $('export-scores').addEventListener('click',()=>exportScores(rows(),runTitle));
-try{const response=await fetch(new URL('../brani/catalogo.json',import.meta.url));if(!response.ok)throw Error('HTTP '+response.status);songs=[...(await response.json()).brani,...await fetchShared()];for(const s of songs)song.add(new Option(s.title,s.id));status.textContent='Catalogo pronto. Crea una stanza.';}catch(e){status.textContent='Catalogo non disponibile: '+e.message;}render();
+try{const response=await fetch(new URL('../brani/catalogo.json',import.meta.url));if(!response.ok)throw Error('HTTP '+response.status);songs=[...(await response.json()).brani,...await fetchShared()];songs=sortSongs(songs);for(const s of songs)song.add(new Option(songLabel(s),s.id));status.textContent='Catalogo pronto. Crea una stanza.';}catch(e){status.textContent='Catalogo non disponibile: '+e.message;}render();
