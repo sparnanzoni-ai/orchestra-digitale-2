@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import {markRepeats} from '../beta-midi/js/pianoroll.js';
+const note=(midi,start,duration=.5)=>({midi,start,duration});
+const notes=[note(64,0),note(67,0,2),note(64,.5),note(64,1.1),note(64,3)];
+const before=structuredClone(notes);
+markRepeats(notes);
+assert.deepEqual(notes.map(n=>n.repeat),[1,undefined,2,3,undefined]);
+assert.deepEqual(notes.map(({midi,start,duration})=>({midi,start,duration})),before);
+assert.equal(notes[0].nextAttack,.5);
+assert.equal(notes[1].nextAttack,undefined);
+
+import {bindRoll} from '../beta-midi/js/pianoroll.js';
+const bars=[],labels=[];
+const g={setTransform(){},clearRect(){bars.length=labels.length=0},beginPath(){},moveTo(){},lineTo(){},stroke(){},fillRect(x,y,w,h){if(this.fillStyle==='#79aaff')bars.push({top:y,bottom:y+h})},fillText(s){labels.push(s)}};
+const el=new EventTarget();
+el.getBoundingClientRect=()=>({left:0,width:40,height:185});
+el.getContext=()=>g;
+el.querySelectorAll=()=>[{dataset:{midi:64},getBoundingClientRect:el.getBoundingClientRect,classList:{contains:()=>false}}];
+globalThis.document={addEventListener(){},querySelector:()=>el};
+globalThis.window=el;
+globalThis.requestAnimationFrame=()=>1;
+globalThis.cancelAnimationFrame=()=>{};
+const roll=bindRoll(el);
+roll.startRemote({notes:before},Date.now()+1500);
+assert.deepEqual(labels,['1','2','3']);
+assert.ok(bars[0].top-bars[1].bottom>=4.99);
+assert.ok(Math.abs(bars[0].bottom-bars[1].bottom-30)<.001);
+console.log('Attacchi, separazione e numerazione OK');
