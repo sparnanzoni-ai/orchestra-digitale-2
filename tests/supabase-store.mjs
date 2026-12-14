@@ -13,3 +13,11 @@ const migrated=createSupabaseStore({...opts,seed:[song,extra]});assert.deepEqual
 const extra2={...song,id:'shared-test-natale-v2'};
 row={dati:{schemaVersion:1,brani:[song],astroMigration:true,natale2026v1:true},updated_at:'2026-12-14T00:00:00Z'};
 const next=createSupabaseStore({...opts,seed:[song,extra,extra2]});assert.deepEqual(await next.get(),[song,extra2]);await next.put([song]);assert.deepEqual(await createSupabaseStore({...opts,seed:[song,extra,extra2]}).get(),[song]);
+
+const v3={...song,id:'shared-test-natale-v3'},v4={...song,id:'shared-test-natale-v4'};
+row={dati:{schemaVersion:1,brani:[song],natale2026v3:true},updated_at:'2026-12-14T01:00:00Z'};
+const upgrade=createSupabaseStore({...opts,seed:[song,v3,v4]});
+assert.deepEqual(await upgrade.get(),[song,v4]);
+assert.deepEqual(await upgrade.get(),[song,v4]);
+await upgrade.put([song]);
+assert.deepEqual(await upgrade.get(),[song]);
