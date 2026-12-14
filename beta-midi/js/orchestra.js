@@ -5,7 +5,7 @@ export function bindOrchestra(root,roll){
  const $=id=>document.getElementById(id),join=$('join-room'),leave=$('leave-room'),ready=$('room-ready'),status=$('join-status'),code=$('join-code');
  let ws=null,joined=false,assigned=null,running=false,offset=null,best=Infinity,timer=0,probe=0,entries=null,runId=null,samples=[];
  const send=m=>{if(ws?.readyState===WebSocket.OPEN)ws.send(JSON.stringify(m));};
- const controls=['roll-start','roll-pause','roll-reset','song-select','part-select','practice-speed','practice-mode','player-name'];
+ const controls=['listen-all','listen-part','roll-start','roll-pause','roll-reset','song-select','part-select','practice-speed','practice-mode','player-name'];
  function lock(on){for(const id of controls)$(id).disabled=on;join.disabled=on;code.disabled=on;leave.disabled=!on;ready.disabled=!on||!assigned||running||offset===null||!entries;}
  function cleanup(){clearTimeout(timer);clearInterval(probe);running=false;joined=false;assigned=null;offset=null;best=Infinity;samples=[];runId=null;roll.stopRemote();allNotesOff();lock(false);$('roll-pause').disabled=true;$('practice-mode').dispatchEvent(new Event('change'));$('song-select').dispatchEvent(new Event('change'));}
  async function load(){const res=await fetch(new URL('../brani/catalogo.json',import.meta.url));if(!res.ok)throw Error('Catalogo non disponibile');entries=[...(await res.json()).brani,...await fetchShared()];}

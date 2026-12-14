@@ -19,5 +19,5 @@ export function bindRoll(root,song=demo){
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!remote&&state==='running')pause.click();});
  if(typeof ResizeObserver==='function')new ResizeObserver(draw).observe(canvas);else window.addEventListener('resize',draw);
  prepare();draw();
- return {startRemote(next,localAt){stopFrame();remote=true;song=next;rate=1;mode='orchestra';tolerance=.22;prepare();origin=performance.now()+localAt-Date.now();state='running';start.disabled=true;pause.disabled=true;tick();},stopRemote(){remote=false;stopFrame();state='idle';prepare();draw();},setSong(next){reset.click();song=next;prepare();draw();},configure(options){rate=options.rate;mode=options.mode;tolerance=mode==='training'?.35:.22;reset.click();}};
+ return {stopPreviewPractice(){if(remote)throw Error('Ascolto non disponibile durante la sessione');reset.click();},startRemote(next,localAt){stopFrame();remote=true;song=next;rate=1;mode='orchestra';tolerance=.22;prepare();origin=performance.now()+localAt-Date.now();state='running';start.disabled=true;pause.disabled=true;tick();},stopRemote(){remote=false;stopFrame();state='idle';prepare();draw();},setSong(next){reset.click();song=next;prepare();draw();},configure(options){rate=options.rate;mode=options.mode;tolerance=mode==='training'?.35:.22;reset.click();}};
 }

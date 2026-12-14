@@ -1,3 +1,4 @@
+import {bindPreview} from './preview.js?v=1';
 import {fetchShared} from './shared-library.js?v=backend1';
 // Catalog format: beat and duration in quarter-note units; swing maps subdivisions.
 export function compilePart(song,part){
@@ -16,6 +17,6 @@ export async function bindCatalog(roll){
  function current(){return entries.find(s=>s.id===songs.value);}
  function load(){try{const s=current(),p=s.parts.find(p=>p.id===parts.value);roll.setSong(compilePart(s,p));info.textContent=s.bpm+' BPM · '+s.key+(s.swing>.5?' · Swing':'');}catch(e){info.textContent='Errore: '+e.message;}}
  function selectSong(){const s=current();parts.replaceChildren();for(const p of s.parts)parts.add(new Option(p.name,p.id));load();}
- songs.addEventListener('change',selectSong);parts.addEventListener('change',load);songs.disabled=false;parts.disabled=false;selectSong();
+ songs.addEventListener('change',selectSong);parts.addEventListener('change',load);songs.disabled=false;parts.disabled=false;selectSong();bindPreview({current,part:()=>parts.value,compile:compilePart,roll});
  }catch(e){info.textContent='Catalogo non disponibile: '+e.message+' · Rimane disponibile l’esercizio dimostrativo.';}
 }

@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {previewEvents} from '../beta-midi/js/preview.js';import {compilePart} from '../beta-midi/js/catalogo.js';
+const song={title:'Test',bpm:60,parts:[{id:'m',name:'Melodia',notes:[{midi:60,beat:0,duration:1}]},{id:'b',name:'Basso',notes:[{midi:67,beat:0,duration:2}]}]};const e=previewEvents(song,null,compilePart,.5);assert.equal(e.length,2);assert.equal(e[1].duration,4);assert.equal(e[1].voice,'bass');assert.equal(previewEvents(song,'m',compilePart).length,1);console.log('Ascolto parti OK');
