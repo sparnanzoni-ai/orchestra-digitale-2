@@ -5512,6 +5512,1061 @@
           ]
         }
       ]
+    },
+    {
+      "id": "shared-feliz-navidad-natale-v5",
+      "title": "Feliz Navidad – versione precedente",
+      "bpm": 75,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 1.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 2,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 3,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 3.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 4,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 9.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 10,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 11,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 11.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 12,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 17.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 18,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 19,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 19.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 20,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 21.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 22,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 22.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 23.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 24.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 25,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 25.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 26,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 27,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 27.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 33.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 34,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 35,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 35.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 36,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 41.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 42,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 43,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 43.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 44,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 49.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 50,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 51,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 51.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 52,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 53.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 54,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 54.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 55.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 56.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 57,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 57.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 58,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 59,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 59.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 64.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 65,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 65.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 66,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 67,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 67.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 68,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 69,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 69.5,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 70.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 72.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 73,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 73.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 74,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 75,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 75.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 76,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 77,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 77.5,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 78.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 80.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 81,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 81.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 82,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 83,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 83.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 84,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 85,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 85.5,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 86.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 87,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 87.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 88,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 88.5,
+              "duration": 1.5
+            },
+            {
+              "midi": 72,
+              "beat": 90,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 90.5,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 91.5,
+              "duration": 0.8333333333333334
+            },
+            {
+              "midi": 76,
+              "beat": 92.33333333333333,
+              "duration": 0.3333333333333333
+            },
+            {
+              "midi": 74,
+              "beat": 92.66666666666666,
+              "duration": 0.3333333333333333
+            },
+            {
+              "midi": 72,
+              "beat": 92.99999999999999,
+              "duration": 3
+            },
+            {
+              "midi": 76,
+              "beat": 96.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 96.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 97.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 97.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 98.49999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 99.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 99.99999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 100.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 101.49999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 102.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 104.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 104.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 105.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 105.99999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 106.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 107.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 107.99999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 108.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 109.49999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 110.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 112.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 112.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 113.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 76,
+              "beat": 113.99999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 114.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 115.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 115.99999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 116.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 117.49999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 118.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 118.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 119.49999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 119.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 120.49999999999999,
+              "duration": 1.5
+            },
+            {
+              "midi": 72,
+              "beat": 121.99999999999999,
+              "duration": 0.5
+            },
+            {
+              "midi": 74,
+              "beat": 122.49999999999999,
+              "duration": 1
+            },
+            {
+              "midi": 74,
+              "beat": 123.49999999999999,
+              "duration": 0.8333333333333334
+            },
+            {
+              "midi": 76,
+              "beat": 124.33333333333331,
+              "duration": 0.3333333333333333
+            },
+            {
+              "midi": 74,
+              "beat": 124.66666666666664,
+              "duration": 0.3333333333333333
+            },
+            {
+              "midi": 72,
+              "beat": 124.99999999999997,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 129.49999999999997,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 129.99999999999997,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 130.99999999999997,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 131.49999999999997,
+              "duration": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared-jingle-bell-rock-natale-v5",
+      "title": "Jingle Bell Rock – versione precedente",
+      "bpm": 70,
+      "key": "Do maggiore",
+      "swing": 0.6666666666666666,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia",
+          "notes": [
+            {
+              "midi": 72,
+              "beat": 0,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 0.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 1,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 2,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 2.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 3,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 4,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 4.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 5.5,
+              "duration": 2.5
+            },
+            {
+              "midi": 69,
+              "beat": 8,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 8.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 9,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 10,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 11,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 12,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 12.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 13,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 14,
+              "duration": 2
+            },
+            {
+              "midi": 62,
+              "beat": 16,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 16.5,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 17.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 18,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 18.5,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 19.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 20,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 20.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 21,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 22,
+              "duration": 2
+            },
+            {
+              "midi": 69,
+              "beat": 25,
+              "duration": 0.5
+            },
+            {
+              "midi": 68,
+              "beat": 25.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 26,
+              "duration": 0.5
+            },
+            {
+              "midi": 68,
+              "beat": 26.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 27,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 28,
+              "duration": 1
+            },
+            {
+              "midi": 63,
+              "beat": 29,
+              "duration": 0.5
+            },
+            {
+              "midi": 63,
+              "beat": 29.5,
+              "duration": 2.5
+            },
+            {
+              "midi": 72,
+              "beat": 32,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 32.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 72,
+              "beat": 33,
+              "duration": 1
+            },
+            {
+              "midi": 71,
+              "beat": 34,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 34.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 35,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 36,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 36.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 37,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 37.5,
+              "duration": 2.5
+            },
+            {
+              "midi": 69,
+              "beat": 40,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 40.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 41,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 42,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 43,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 44,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 44.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 45,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 46,
+              "duration": 2
+            },
+            {
+              "midi": 62,
+              "beat": 48,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 48.5,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 49.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 50,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 50.5,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 51.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 52,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 52.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 53,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 54,
+              "duration": 2
+            },
+            {
+              "midi": 69,
+              "beat": 57,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 57.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 71,
+              "beat": 58,
+              "duration": 1
+            },
+            {
+              "midi": 67,
+              "beat": 59,
+              "duration": 1
+            },
+            {
+              "midi": 72,
+              "beat": 60,
+              "duration": 3
+            }
+          ]
+        }
+      ]
     }
   ]
 }

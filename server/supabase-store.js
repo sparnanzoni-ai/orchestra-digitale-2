@@ -13,14 +13,14 @@ export function createSupabaseStore({url,key,seed=[],request=fetch}){
   if(!r.ok)throw Error('Database non disponibile (HTTP '+r.status+')');
   return r.status===204?null:await r.json().catch(()=>null);
  }
- const additions=seed.filter(s=>s.id==='shared-astro-del-ciel-v1'||s.id.endsWith('-natale-v1')||s.id.endsWith('-natale-v2')||s.id.endsWith('-natale-v3')||s.id.endsWith('-natale-v4'));
- const marker='natale2026v4';
+ const additions=seed.filter(s=>s.id==='shared-astro-del-ciel-v1'||s.id.endsWith('-natale-v1')||s.id.endsWith('-natale-v2')||s.id.endsWith('-natale-v3')||s.id.endsWith('-natale-v4')||s.id.endsWith('-natale-v5'));
+ const marker='natale2026v5';
  async function get(){
   for(let i=0;i<6;i++){
    const rows=await call('GET','id=eq.catalogo-v1&select=dati,updated_at');
    if(!Array.isArray(rows))throw Error('Risposta database non valida');
    if(!rows.length){
-    const data={...validate({schemaVersion:1,brani:seed}),astroMigration:true,natale2026v1:true,natale2026v2:true,natale2026v3:true,[marker]:true};
+    const data={...validate({schemaVersion:1,brani:seed}),astroMigration:true,natale2026v1:true,natale2026v2:true,natale2026v3:true,natale2026v4:true,[marker]:true};
     await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:data},'resolution=ignore-duplicates,return=minimal');continue;
    }
    const row=rows[0],old=row.dati,current=validate(old);
@@ -30,10 +30,11 @@ export function createSupabaseStore({url,key,seed=[],request=fetch}){
     if(song.id.endsWith('-natale-v1')&&old.natale2026v1===true)continue;
     if(song.id.endsWith('-natale-v2')&&old.natale2026v2===true)continue;
     if(song.id.endsWith('-natale-v3')&&old.natale2026v3===true)continue;
+    if(song.id.endsWith('-natale-v4')&&old.natale2026v4===true)continue;
     if(current.brani.length===100)return validate(old).brani;
     if(!current.brani.some(s=>s.id===song.id))current.brani.push(song);
    }
-   const data={...validate(current),astroMigration:true,natale2026v1:true,natale2026v2:true,natale2026v3:true,[marker]:true};
+   const data={...validate(current),astroMigration:true,natale2026v1:true,natale2026v2:true,natale2026v3:true,natale2026v4:true,[marker]:true};
    if(Buffer.byteLength(JSON.stringify(data))>5*1024*1024)throw Error('Catalogo troppo grande');
    if(!row.updated_at)throw Error('Versione archivio non disponibile');
    const q=new URLSearchParams({id:'eq.catalogo-v1',updated_at:'eq.'+row.updated_at}).toString();
@@ -44,7 +45,7 @@ export function createSupabaseStore({url,key,seed=[],request=fetch}){
  async function put(brani){
   const data=validate({schemaVersion:1,brani});
   if(Buffer.byteLength(JSON.stringify(data))>5*1024*1024)throw Error('Catalogo troppo grande');
-  await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:{...data,astroMigration:true,natale2026v1:true,natale2026v2:true,natale2026v3:true,[marker]:true},updated_at:new Date().toISOString()},'resolution=merge-duplicates,return=minimal');return data;
+  await call('POST','on_conflict=id',{id,titolo:'Repertorio comune',dati:{...data,astroMigration:true,natale2026v1:true,natale2026v2:true,natale2026v3:true,natale2026v4:true,[marker]:true},updated_at:new Date().toISOString()},'resolution=merge-duplicates,return=minimal');return data;
  }
  return {get,put};
 }
