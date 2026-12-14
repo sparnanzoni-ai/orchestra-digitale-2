@@ -1,0 +1,47 @@
+name: Test e aggiornamento Render Beta
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'beta-midi/**'
+      - 'server/**'
+      - 'tests/**'
+      - '.github/workflows/render-beta.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: render-beta
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --experimental-default-type=module tests/adattamento-midi.mjs
+      - run: node --experimental-default-type=module tests/condivisi-midi.mjs
+      - run: node --experimental-default-type=module --check beta-midi/js/catalogo.js
+      - run: node --experimental-default-type=module --check beta-midi/js/midi-ui.js
+      - run: node --check server/beta-server.js
+      - run: node --check server/teacher-api.js
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Richiedi aggiornamento Render
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK" ]; then
+            echo 'Secret RENDER_DEPLOY_HOOK non configurato.'
+            exit 1
+          fi
+          if ! curl --silent --fail --max-time 60 --output /dev/null --request POST "$RENDER_DEPLOY_HOOK" 2>/dev/null; then
+            echo 'Render non ha confermato la richiesta di aggiornamento.'
+            exit 1
+          fi
+          echo 'Richiesta di aggiornamento accettata da Render. Verificare lo stato Live su Render.'
