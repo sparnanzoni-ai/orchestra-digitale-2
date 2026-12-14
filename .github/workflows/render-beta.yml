@@ -32,6 +32,7 @@ jobs:
       - run: node --experimental-default-type=module tests/preview.mjs
       - run: node --experimental-default-type=module --check beta-midi/js/preview.js
       - run: node --experimental-default-type=module tests/difficulty.mjs
+      - run: node --experimental-default-type=module tests/teacher-access.mjs
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main'
