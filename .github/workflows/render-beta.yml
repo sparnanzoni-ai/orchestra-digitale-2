@@ -27,6 +27,8 @@ jobs:
       - run: node --experimental-default-type=module --check beta-midi/js/midi-ui.js
       - run: node --check server/beta-server.js
       - run: node --check server/teacher-api.js
+      - run: node --check server/supabase-store.js
+      - run: node --experimental-default-type=module tests/supabase-store.mjs
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main'
