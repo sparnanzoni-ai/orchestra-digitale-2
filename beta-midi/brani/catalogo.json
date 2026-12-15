@@ -251,6 +251,217 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tu-scendi-dalle-stelle",
+      "title": "Tu scendi dalle stelle – strofa semplificata",
+      "bpm": 66,
+      "key": "Do maggiore",
+      "swing": 0.5,
+      "parts": [
+        {
+          "id": "melodia",
+          "name": "Melodia",
+          "notes": [
+            {
+              "midi": 67,
+              "beat": 0,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 0.5,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 1.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 2,
+              "duration": 1
+            },
+            {
+              "midi": 65,
+              "beat": 3,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 3.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 4,
+              "duration": 1.5
+            },
+            {
+              "midi": 62,
+              "beat": 6,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 6.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 7,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 7.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 8,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 8.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 9,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 9.5,
+              "duration": 2
+            },
+            {
+              "midi": 64,
+              "beat": 12,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 12.5,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 13.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 14,
+              "duration": 1
+            },
+            {
+              "midi": 64,
+              "beat": 15,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 15.5,
+              "duration": 1.5
+            },
+            {
+              "midi": 69,
+              "beat": 17,
+              "duration": 1
+            },
+            {
+              "midi": 69,
+              "beat": 18,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 18.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 69,
+              "beat": 19,
+              "duration": 0.5
+            },
+            {
+              "midi": 67,
+              "beat": 19.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 65,
+              "beat": 20,
+              "duration": 0.5
+            },
+            {
+              "midi": 64,
+              "beat": 20.5,
+              "duration": 0.5
+            },
+            {
+              "midi": 62,
+              "beat": 21,
+              "duration": 0.5
+            },
+            {
+              "midi": 60,
+              "beat": 21.5,
+              "duration": 2
+            }
+          ]
+        },
+        {
+          "id": "basso",
+          "name": "Basso",
+          "notes": [
+            {
+              "midi": 60,
+              "beat": 0.5,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 3.5,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 6.5,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 9.5,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 12.5,
+              "duration": 3
+            },
+            {
+              "midi": 62,
+              "beat": 15.5,
+              "duration": 3
+            },
+            {
+              "midi": 67,
+              "beat": 18.5,
+              "duration": 3
+            },
+            {
+              "midi": 60,
+              "beat": 21.5,
+              "duration": 2.5
+            }
+          ]
+        }
+      ]
     }
   ]
 }
