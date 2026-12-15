@@ -726,9 +726,9 @@
     },
     {
       "id": "happy-xmas-midi",
-      "title": "Happy Xmas (War Is Over) – estratto MIDI didattico",
+      "title": "Happy Xmas (War Is Over) – melodia su due ottave",
       "bpm": 76,
-      "key": "MIDI adattato",
+      "key": "La maggiore",
       "swing": 0.5,
       "parts": [
         {
@@ -736,169 +736,184 @@
           "name": "Melodia",
           "notes": [
             {
-              "midi": 69,
+              "midi": 64,
               "beat": 0,
-              "duration": 0.25
-            },
-            {
-              "midi": 64,
-              "beat": 0.5,
-              "duration": 3.25
-            },
-            {
-              "midi": 64,
-              "beat": 4,
-              "duration": 0.25
+              "duration": 0.325
             },
             {
               "midi": 69,
-              "beat": 4.5,
-              "duration": 0.25
+              "beat": 0.4917,
+              "duration": 0.3917
             },
             {
               "midi": 71,
-              "beat": 5,
-              "duration": 0.25
+              "beat": 0.9833,
+              "duration": 0.175
             },
             {
-              "midi": 61,
-              "beat": 5.5,
+              "midi": 73,
+              "beat": 1.2583,
               "duration": 0.5
-            },
-            {
-              "midi": 71,
-              "beat": 6,
-              "duration": 4
-            },
-            {
-              "midi": 66,
-              "beat": 10.25,
-              "duration": 0.25
-            },
-            {
-              "midi": 71,
-              "beat": 10.5,
-              "duration": 0.5
-            },
-            {
-              "midi": 61,
-              "beat": 11,
-              "duration": 0.5
-            },
-            {
-              "midi": 62,
-              "beat": 11.5,
-              "duration": 0.5
-            },
-            {
-              "midi": 61,
-              "beat": 12,
-              "duration": 0.5
-            },
-            {
-              "midi": 71,
-              "beat": 12.5,
-              "duration": 3.5
-            },
-            {
-              "midi": 64,
-              "beat": 16,
-              "duration": 0.5
-            },
-            {
-              "midi": 61,
-              "beat": 16.5,
-              "duration": 0.5
-            },
-            {
-              "midi": 64,
-              "beat": 17,
-              "duration": 0.25
-            },
-            {
-              "midi": 61,
-              "beat": 17.5,
-              "duration": 0.25
-            },
-            {
-              "midi": 71,
-              "beat": 17.75,
-              "duration": 0.25
             },
             {
               "midi": 69,
-              "beat": 18,
-              "duration": 0.75
-            },
-            {
-              "midi": 66,
-              "beat": 18.75,
-              "duration": 0.25
+              "beat": 2,
+              "duration": 0.2583
             },
             {
               "midi": 64,
-              "beat": 19,
-              "duration": 3
+              "beat": 2.4667,
+              "duration": 3.2917
+            },
+            {
+              "midi": 64,
+              "beat": 5.9167,
+              "duration": 0.3333
             },
             {
               "midi": 69,
-              "beat": 22,
-              "duration": 0.25
+              "beat": 6.4,
+              "duration": 0.3
+            },
+            {
+              "midi": 71,
+              "beat": 6.875,
+              "duration": 0.3333
+            },
+            {
+              "midi": 73,
+              "beat": 7.4417,
+              "duration": 0.4083
+            },
+            {
+              "midi": 71,
+              "beat": 7.9417,
+              "duration": 4.0667
             },
             {
               "midi": 66,
-              "beat": 22.5,
-              "duration": 0.25
+              "beat": 12.175,
+              "duration": 0.2
             },
             {
-              "midi": 66,
-              "beat": 23,
-              "duration": 0.25
+              "midi": 71,
+              "beat": 12.375,
+              "duration": 0.4167
             },
             {
-              "midi": 66,
-              "beat": 23.5,
-              "duration": 0.5
+              "midi": 73,
+              "beat": 12.875,
+              "duration": 0.4583
+            },
+            {
+              "midi": 74,
+              "beat": 13.4,
+              "duration": 0.525
+            },
+            {
+              "midi": 73,
+              "beat": 13.9333,
+              "duration": 0.4
+            },
+            {
+              "midi": 71,
+              "beat": 14.425,
+              "duration": 3.4917
             },
             {
               "midi": 64,
-              "beat": 24,
+              "beat": 17.9167,
+              "duration": 0.525
+            },
+            {
+              "midi": 73,
+              "beat": 18.4417,
+              "duration": 0.4
+            },
+            {
+              "midi": 76,
+              "beat": 18.9417,
+              "duration": 0.375
+            },
+            {
+              "midi": 73,
+              "beat": 19.4583,
               "duration": 0.25
             },
             {
-              "midi": 62,
-              "beat": 24.5,
-              "duration": 3.5
+              "midi": 71,
+              "beat": 19.7083,
+              "duration": 0.2083
             },
             {
               "midi": 69,
-              "beat": 28,
-              "duration": 0.5
-            },
-            {
-              "midi": 62,
-              "beat": 28.5,
-              "duration": 0.25
-            },
-            {
-              "midi": 64,
-              "beat": 29,
-              "duration": 0.25
+              "beat": 19.975,
+              "duration": 0.7083
             },
             {
               "midi": 66,
-              "beat": 29.5,
-              "duration": 0.25
+              "beat": 20.6833,
+              "duration": 0.225
             },
             {
               "midi": 64,
-              "beat": 29.75,
-              "duration": 0.25
+              "beat": 20.9083,
+              "duration": 3.0083
             },
             {
-              "midi": 64,
-              "beat": 30,
-              "duration": 2
+              "midi": 69,
+              "beat": 23.9583,
+              "duration": 0.3667
+            },
+            {
+              "midi": 78,
+              "beat": 24.475,
+              "duration": 0.2833
+            },
+            {
+              "midi": 78,
+              "beat": 24.9,
+              "duration": 0.3417
+            },
+            {
+              "midi": 78,
+              "beat": 25.3917,
+              "duration": 0.4167
+            },
+            {
+              "midi": 76,
+              "beat": 25.8833,
+              "duration": 0.375
+            },
+            {
+              "midi": 74,
+              "beat": 26.4,
+              "duration": 3.5417
+            },
+            {
+              "midi": 69,
+              "beat": 29.9667,
+              "duration": 0.425
+            },
+            {
+              "midi": 74,
+              "beat": 30.45,
+              "duration": 0.2917
+            },
+            {
+              "midi": 76,
+              "beat": 30.9167,
+              "duration": 0.3
+            },
+            {
+              "midi": 78,
+              "beat": 31.425,
+              "duration": 0.3083
+            },
+            {
+              "midi": 76,
+              "beat": 31.7333,
+              "duration": 0.2
             }
           ]
         },
@@ -907,39 +922,39 @@
           "name": "Basso",
           "notes": [
             {
+              "beat": 2.02,
               "midi": 69,
-              "beat": 0,
-              "duration": 6
+              "duration": 5.94
             },
             {
+              "beat": 7.94,
               "midi": 71,
-              "beat": 6,
-              "duration": 6
+              "duration": 5.98
             },
             {
+              "beat": 13.95,
               "midi": 64,
-              "beat": 12,
-              "duration": 6
+              "duration": 6.01
             },
             {
+              "beat": 19.94,
               "midi": 69,
-              "beat": 18,
-              "duration": 5
+              "duration": 4.92
             },
             {
+              "beat": 24.94,
               "midi": 71,
-              "beat": 23,
-              "duration": 0.25
+              "duration": 0.34
             },
             {
+              "beat": 25.45,
+              "midi": 73,
+              "duration": 0.34
+            },
+            {
+              "beat": 25.98,
               "midi": 62,
-              "beat": 24,
-              "duration": 6
-            },
-            {
-              "midi": 64,
-              "beat": 30,
-              "duration": 2
+              "duration": 5.96
             }
           ]
         }
