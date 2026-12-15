@@ -1,3 +1,42 @@
 body.student-page{display:block;padding:8px;min-height:100dvh}.student-page .student{width:min(100%,1500px);margin:auto;padding:12px 16px;border-radius:12px;min-height:calc(100dvh - 16px);display:flex;flex-direction:column;gap:7px}.student header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.student h1{font-size:clamp(1.2rem,3vw,1.8rem);margin:0}.student p{margin:4px 0}.student .roll-controls{margin:0;gap:8px}.student button,.student select,.student input:not([type=checkbox]):not([type=range]){font:inherit;border-radius:7px;border:1px solid #536074;padding:6px 9px}.student button{background:#9ee6db;color:#10252c;font-weight:650}.student button:disabled{opacity:.45}.student select,.student input:not([type=checkbox]):not([type=range]){background:#101827;color:#f5f7fb;max-width:100%}.student details{background:#152238;border-radius:8px;padding:7px 10px}.student summary{cursor:pointer;color:#9ee6db}.student details[open]>*:not(summary){margin-top:8px}.student .roll{flex:1 0 120px;height:clamp(120px,37dvh,460px);min-height:120px}.student .keyboard{flex:none;height:clamp(100px,24dvh,230px);margin:0 0 3px}.student .keyboard-status,.student .roll-status{min-height:1.3em;font-size:.9rem}.student .roll-legend{font-size:.78rem}.student .footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.student .footer a{padding:5px 10px;font-size:.85rem}.student:fullscreen{width:100%;height:100%;overflow:auto;border-radius:0}.student.focus-mode{position:fixed;inset:0;z-index:20;width:100%;height:100dvh;overflow:auto;border-radius:0}.student.focus-mode .secondary{display:none}.student.focus-mode .roll{flex:1 0 120px;height:auto}.student.focus-mode .keyboard{height:clamp(100px,28dvh,260px)}@media(max-height:600px) and (orientation:landscape){.student-page .student{padding:6px 10px;gap:4px}.student .keyboard{height:clamp(85px,24dvh,145px)}.student .roll{min-height:85px;flex-basis:85px;height:24dvh}.student .roll-legend{display:none}.student h1{font-size:1.1rem}.student button,.student select{padding:4px 7px}.student .roll-controls{gap:5px}}
 /* Piano keys must override the generic student button styles. */
 .student .keyboard button.key{padding:0 0 12px;border:1px solid #536074;align-items:flex-end;justify-content:center;min-width:0;font-size:clamp(9px,1.8vw,16px)}.student .keyboard button.key.white{background:#fff;color:#152239;border-radius:0 0 6px 6px}.student .keyboard button.key.black{background:#10131a;color:#fff;border-radius:0 0 5px 5px}.student .keyboard button.key.active{background:#49bfa9;color:#10252c}
+
+/* Midnight Studio — visual layer only; preserve keyboard geometry and touch behavior. */
+body.student-page{color-scheme:dark;background:radial-gradient(ellipse at 10% 0%,#26305c 0,transparent 45%),radial-gradient(ellipse at 95% 15%,#352451 0,transparent 45%),#080f20;color:#edf4ff;padding:10px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.student-page .student{background:linear-gradient(145deg,#141f36,#10182a 60%,#19172e);border:1px solid #344365;border-radius:20px;box-shadow:0 12px 40px #0005;padding:clamp(10px,1.5vw,20px);gap:8px}
+.student header{padding:4px 0 10px;border-bottom:1px solid #344365}
+.student h1{color:#f5f8ff;font-weight:800;letter-spacing:-.035em;font-size:clamp(1.25rem,3vw,2rem)}
+.student h1::before{content:"♫";display:inline-grid;place-items:center;width:1.55em;height:1.55em;margin-right:.45em;border-radius:12px;background:linear-gradient(135deg,#62f5d6,#80a9ff);color:#11223a;vertical-align:middle}
+.student .roll-controls{gap:9px}
+.student label{font-size:.86rem;color:#c9d6ec;font-weight:600}
+.student button:not(.key),.student select,.student input:not([type=checkbox]):not([type=range]){border-radius:10px;padding:8px 12px;min-height:36px;border:1px solid #425476}
+.student button:not(.key){background:#243653;color:#e3efff;font-weight:700;cursor:pointer}
+.student button:not(.key):not(:disabled):hover{background:#32496b}
+.student button:not(.key):disabled{opacity:.42;cursor:default}
+.student #join-room,.student #roll-start,.student #audio-enable,.student #room-ready{background:linear-gradient(135deg,#76f3d9,#51c9ef);color:#102239;border-color:#76f3d9}
+.student #join-room:hover:not(:disabled),.student #roll-start:hover:not(:disabled),.student #audio-enable:hover:not(:disabled),.student #room-ready:hover:not(:disabled){background:#a2ffe8;color:#102239}
+.student #focus-mode{border-color:#8473c8;background:#332950;color:#e9ddff}
+.student #leave-room,.student #listen-stop{color:#ffb6ba}
+.student select,.student input:not([type=checkbox]):not([type=range]){background:#0d1729;color:#f0f6ff}
+.student input::placeholder{color:#a0aec8}
+.student input[type=range],.student input[type=checkbox]{accent-color:#69e8cf}
+.student :is(button,input,select,summary):focus-visible{outline:2px solid #8cebdc;outline-offset:3px}
+.student details{background:#19263d;border:1px solid #344563;border-radius:12px;padding:9px 13px}
+.student details.orchestra-panel{background:linear-gradient(115deg,#19374a,#252447);border-color:#56879c}
+.student summary{color:#c6f7ee;font-weight:750;letter-spacing:.01em}
+.student .orchestra-panel summary{color:#8efbe0;font-size:1.02rem}
+.student #join-code{width:9ch;letter-spacing:.13em;text-align:center;font-variant-numeric:tabular-nums}
+.student #join-status,.student #audio-status,.student #song-info,.student #listen-status{color:#b6c8e3;font-size:.82rem}
+.student #join-status{color:#b3f3e5}
+.student .roll-legend{color:#c0cfe6}
+.student .roll{border:1px solid #52658a;border-bottom:0;border-radius:14px 14px 0 0;background:#0b1528;box-shadow:0 0 18px #76a8ff18}
+.student .keyboard{border-radius:0 0 10px 10px}
+.student .keyboard button.key.white{background:linear-gradient(#cdd9e9 0%,#fff 28%,#f0f5ff 94%,#ccd9e9 100%);color:#26354b;border-color:#687992;box-shadow:inset 0 -4px 0 #9aaec94d}
+.student .keyboard button.key.black{background:linear-gradient(110deg,#3b475c,#111827 60%);border-color:#52617c;box-shadow:0 3px 4px #0008,inset 0 -4px 0 #050a15}
+.student .keyboard button.key.active{background:#67f0cd;color:#102239;box-shadow:inset 0 0 0 2px #b1ffed,0 0 12px #64f3d488}
+.student #practice-summary:not(:empty){border:1px solid #4d857c;background:#183c3c;border-radius:10px;padding:9px 12px;color:#c2fff0;font-weight:700}
+.student .footer a{background:#263653;color:#d9e8ff}
+@media(max-width:680px){body.student-page{padding:4px}.student-page .student{padding:9px;border-radius:12px}.student .orchestra-panel .roll-controls label{flex:1 1 135px}.student .orchestra-panel input{max-width:100%}.student #player-name{width:100%}.student #song-select{max-width:min(65vw,350px)}}
+@media(max-height:600px) and (orientation:landscape){body.student-page{padding:4px}.student-page .student{padding:6px 10px;gap:4px}.student header{padding:0 0 4px}.student h1{font-size:1.1rem}.student button:not(.key),.student select,.student input:not([type=checkbox]):not([type=range]){min-height:28px;padding:4px 7px}.student details{padding:4px 8px}.student .roll-controls{gap:5px}}
+.student-page .student.focus-mode,.student-page .student:fullscreen{border:0;border-radius:0;max-width:none;width:100%;margin:0}
