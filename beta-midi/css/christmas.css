@@ -14,3 +14,24 @@ body.student-page.christmas{background:radial-gradient(ellipse at 10% 0%,#254b43
 .christmas .student .keyboard button.key.active{background:#67f0cd;color:#102239}
 .christmas .student.focus-mode .season-badge{display:none}
 @media(max-height:600px) and (orientation:landscape){.christmas .season-badge{display:none}}
+
+/* Christmas concert: festive lights and snow outside the playing area. */
+body.student-page.christmas{background-color:#102c23;background-image:radial-gradient(circle at 15px 20px,#fff9 1.5px,transparent 2.5px),radial-gradient(circle at 64px 65px,#ffedc866 1px,transparent 2px),radial-gradient(ellipse at 85% 0%,#8d263c 0,transparent 55%),linear-gradient(145deg,#174b33,#0a211c);background-size:95px 103px,127px 139px,100% 100%,100% 100%}
+.christmas .student{background:linear-gradient(150deg,#143b2d,#102b28 52%,#441d2b);border:2px solid #d5b66e}
+.christmas .student header{position:relative;padding:16px 10px 12px;border-radius:12px;background:linear-gradient(110deg,#8c1931,#b32a40 48%,#6e172b);border:1px solid #e8c77d;box-shadow:inset 0 0 24px #42112166}
+.christmas .student header::before{content:"";position:absolute;inset:0 10px auto;height:9px;pointer-events:none;background:radial-gradient(ellipse at center,#ffe5a0 0 22%,#ffb74b66 40%,transparent 68%) 0 0/44px 9px repeat-x,radial-gradient(ellipse at center,#a4ffcd 0 22%,#43da8a66 40%,transparent 68%) 22px 0/44px 9px repeat-x}
+.christmas .student h1::before{content:"🎄";background:#fff0c7;color:#173c2b;box-shadow:0 0 12px #f7d17c66}
+.christmas .season-badge{color:#ffe7a7;letter-spacing:.1em}
+.christmas .season-badge::before{content:"✦  "}
+.christmas .season-badge::after{content:"  ✦  ❄  ★"}
+.christmas .student details.orchestra-panel{background:linear-gradient(115deg,#235c3e,#17412f);border:1px solid #e0bd72;box-shadow:inset 0 0 16px #0f3528}
+.christmas .student .orchestra-panel summary::before{content:"🎁  "}
+.christmas .student details:not(.orchestra-panel){background:#17382e;border-color:#587861}
+.christmas .student #focus-mode{background:#fff0c6;color:#632338;border-color:#e8c77d}
+.christmas .student #roll-start{background:linear-gradient(135deg,#d73947,#a91f32);color:#fff;border-color:#ff9b9f}
+.christmas .student #roll-start:hover:not(:disabled){background:#e04a55;color:#fff}
+.christmas .student .roll{border:2px solid #e7c77f;border-bottom:0;box-shadow:0 0 15px #f1c96e44}
+.christmas .student .footer::after{content:"❄   ★   Buone feste e buona musica!   ★   ❄";font-size:.85rem;color:#ffe4a3;letter-spacing:.025em}
+.christmas .student.focus-mode header{padding:4px 8px;background:#572335}
+.christmas .student.focus-mode header::before{display:none}
+@media(max-height:600px) and (orientation:landscape){.christmas .student header{padding:3px 7px}.christmas .student header::before{display:none}}
