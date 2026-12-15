@@ -1,0 +1,16 @@
+/* Seasonal overlay: remove the christmas class to restore Midnight Studio. */
+body.student-page.christmas{background:radial-gradient(ellipse at 10% 0%,#254b43 0,transparent 52%),radial-gradient(ellipse at 95% 10%,#63283e 0,transparent 45%),#091823}
+.christmas .student{background:linear-gradient(145deg,#172e35,#101b2c 60%,#302034);border-color:#647a72}
+.christmas .student header{border-bottom-color:#b9a06b}
+.christmas .student h1::before{content:"❄";background:linear-gradient(135deg,#fff1bc,#e8ba68);color:#244437}
+.christmas .season-badge{display:inline-block;color:#ffe4a3;font-size:.73rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-top:3px}
+.season-badge{display:none}
+.christmas .student details.orchestra-panel{background:linear-gradient(115deg,#214b40,#382638);border-color:#a99870}
+.christmas .student .orchestra-panel summary{color:#ffe5a7}
+.christmas .student #join-room,.christmas .student #roll-start,.christmas .student #audio-enable,.christmas .student #room-ready{background:linear-gradient(135deg,#fff0b5,#e2b464);border-color:#e9c67f;color:#242b28}
+.christmas .student #join-room:hover:not(:disabled),.christmas .student #roll-start:hover:not(:disabled),.christmas .student #audio-enable:hover:not(:disabled),.christmas .student #room-ready:hover:not(:disabled){background:#fff1c4;color:#242b28}
+.christmas .student #focus-mode{background:#562c3d;border-color:#a96b79;color:#ffe7eb}
+.christmas .student .roll{border-color:#b9a06b;box-shadow:0 0 15px #e6c77e24}
+.christmas .student .keyboard button.key.active{background:#67f0cd;color:#102239}
+.christmas .student.focus-mode .season-badge{display:none}
+@media(max-height:600px) and (orientation:landscape){.christmas .season-badge{display:none}}
